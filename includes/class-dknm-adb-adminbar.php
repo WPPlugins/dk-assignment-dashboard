@@ -1,0 +1,128 @@
+<?php
+/**
+ * Admin bar count of open to-dos assigned to the current user.
+ *
+ * @package DKAssignmentDashboard
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+/**
+ * Admin bar node.
+ */
+class DKNM_ADB_AdminBar {
+
+	/**
+	 * Hook registration.
+	 */
+	public function __construct() {
+		add_action( 'admin_bar_menu', array( $this, 'register_node' ), 999 );
+		add_action( 'admin_enqueue_scripts', array( $this, 'enqueue_assets' ) );
+		add_action( 'wp_enqueue_scripts', array( $this, 'enqueue_assets' ) );
+		add_action( 'wp_ajax_dknm_adb_adminbar_count', array( $this, 'ajax_count' ) );
+	}
+
+	/**
+	 * Add the To-Do node.
+	 *
+	 * @param WP_Admin_Bar $wp_admin_bar Admin bar.
+	 */
+	public function register_node( $wp_admin_bar ) {
+		if ( ! is_user_logged_in() || ! current_user_can( 'edit_posts' ) ) {
+			return;
+		}
+
+		$wp_admin_bar->add_node(
+			array(
+				'id'    => 'dknm-adb-adminbar',
+				'title' => '<span class="ab-label">' . esc_html__( 'To-Do', 'dk-assignment-dashboard' ) . '</span><span class="dknm-adb-count" style="display:none;">0</span>',
+				'href'  => admin_url( 'index.php' ),
+				'meta'  => array(
+					'class' => 'dknm-adb-adminbar-node',
+				),
+			)
+		);
+	}
+
+	/**
+	 * Enqueue count script when the admin bar is visible.
+	 */
+	public function enqueue_assets() {
+		if ( ! is_user_logged_in() || ! current_user_can( 'edit_posts' ) || ! is_admin_bar_showing() ) {
+			return;
+		}
+
+		wp_enqueue_script(
+			'dknm-adb-adminbar',
+			DKNM_ADB_URL . 'assets/js/adminbar.js',
+			array( 'jquery' ),
+			DKNM_ADB_VERSION,
+			true
+		);
+
+		wp_localize_script(
+			'dknm-adb-adminbar',
+			'DKNMADBAdminBar',
+			array(
+				'ajaxUrl' => admin_url( 'admin-ajax.php' ),
+				'nonce'   => wp_create_nonce( 'dknm_adb_nonce' ),
+			)
+		);
+
+		wp_enqueue_style(
+			'dknm-adb-adminbar',
+			DKNM_ADB_URL . 'assets/css/adminbar.css',
+			array(),
+			DKNM_ADB_VERSION
+		);
+	}
+
+	/**
+	 * Return the number of incomplete to-dos assigned to the current user.
+	 */
+	public function ajax_count() {
+		check_ajax_referer( 'dknm_adb_nonce', 'nonce' );
+
+		if ( ! current_user_can( 'edit_posts' ) ) {
+			wp_send_json_error();
+		}
+
+		$user_id = get_current_user_id();
+
+		$q = new WP_Query(
+			array(
+				'post_type'      => DKNM_ADB_CPT,
+				'post_status'    => 'publish',
+				'fields'         => 'ids',
+				'posts_per_page' => 1,
+				'no_found_rows'  => false,
+				'meta_query'     => array( // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_query
+					array(
+						'key'   => '_dknm_adb_assigned_user',
+						'value' => $user_id,
+					),
+					array(
+						'relation' => 'OR',
+						array(
+							'key'     => '_dknm_adb_completed',
+							'compare' => 'NOT EXISTS',
+						),
+						array(
+							'key'     => '_dknm_adb_completed',
+							'value'   => '0',
+							'compare' => '=',
+						),
+					),
+				),
+			)
+		);
+
+		wp_send_json_success(
+			array(
+				'count' => (int) $q->found_posts,
+			)
+		);
+	}
+}

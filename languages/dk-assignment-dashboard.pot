@@ -1,0 +1,201 @@
+# Copyright (C) 2026 DK New Media
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: DK Assignment Dashboard 1.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dk-assignment-dashboard\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-18T16:33:22+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: dk-assignment-dashboard\n"
+
+#. Plugin Name of the plugin
+#: dk-assignment-dashboard.php
+msgid "DK Assignment Dashboard"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: dk-assignment-dashboard.php
+msgid "https://martech.zone/wordpress-plugin-to-do-widget/"
+msgstr ""
+
+#. Description of the plugin
+#: dk-assignment-dashboard.php
+msgid "Assign dashboard tasks to authors and other users. Priorities, due dates, related posts, and completion tracking on the WordPress dashboard."
+msgstr ""
+
+#. Author of the plugin
+#: dk-assignment-dashboard.php
+msgid "DK New Media"
+msgstr ""
+
+#. Author URI of the plugin
+#: dk-assignment-dashboard.php
+msgid "https://dknewmedia.com/"
+msgstr ""
+
+#: includes/class-dknm-adb-adminbar.php:40
+#: includes/class-dknm-adb-cpt.php:33
+#: includes/class-dknm-adb-dashboard.php:121
+msgid "To-Do"
+msgstr ""
+
+#: includes/class-dknm-adb-ajax.php:34
+msgid "Not allowed."
+msgstr ""
+
+#: includes/class-dknm-adb-ajax.php:173
+msgid "Title required"
+msgstr ""
+
+#: includes/class-dknm-adb-ajax.php:178
+#: includes/class-dknm-adb-ajax.php:243
+msgid "Unauthorized"
+msgstr ""
+
+#: includes/class-dknm-adb-ajax.php:197
+msgid "Could not save to-do."
+msgstr ""
+
+#: includes/class-dknm-adb-cpt.php:32
+msgid "To-Dos"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:35
+msgid "Assignments"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:77
+msgid "No to-dos found."
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:78
+#: includes/class-dknm-adb-dashboard.php:108
+msgid "Add To-Do"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:79
+msgid "Update To-Do"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:80
+msgid "Edit To-Do"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:81
+msgid "View To-Do"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:82
+msgid "Delete To-Do"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:83
+msgid "Delete this to-do permanently?"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:84
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:85
+msgid "Close"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:86
+msgid "Yes"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:87
+msgid "No"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:113
+msgid "View Completed"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:122
+msgid "Assigned"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:123
+msgid "Due"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:124
+#: includes/class-dknm-adb-dashboard.php:172
+msgid "Priority"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:128
+msgid "Loading…"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:135
+msgid "Title:"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:136
+msgid "Description:"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:138
+msgid "Related:"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:141
+msgid "Assigned:"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:142
+msgid "Due:"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:143
+msgid "Priority:"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:144
+msgid "Completed:"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:151
+msgid "Title"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:154
+msgid "Description"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:157
+msgid "Related page or post"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:158
+msgid "Search posts or pages…"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:160
+msgid "Assigned user"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:169
+msgid "Due date"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:174
+msgid "1 (Highest)"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:178
+msgid "5 (Lowest)"
+msgstr ""
+
+#: includes/class-dknm-adb-dashboard.php:183
+msgid "Completed"
+msgstr ""
