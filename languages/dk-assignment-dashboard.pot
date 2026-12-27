@@ -2,7 +2,7 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: DK Assignment Dashboard 1.0.1\n"
+"Project-Id-Version: DK Assignment Dashboard 1.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dk-assignment-dashboard\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,7 +21,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: dk-assignment-dashboard.php
-msgid "https://martech.zone/wordpress-plugin-to-do-widget/"
+msgid "https://martech.zone/wordpress-plugin-to-do-widget/?utm_source=wordpress.org&utm_medium=plugin&utm_campaign=dk-assignment-dashboard&utm_content=plugin-uri"
 msgstr ""
 
 #. Description of the plugin
@@ -36,7 +36,7 @@ msgstr ""
 
 #. Author URI of the plugin
 #: dk-assignment-dashboard.php
-msgid "https://dknewmedia.com/"
+msgid "https://dknewmedia.com/?utm_source=wordpress.org&utm_medium=plugin&utm_campaign=dk-assignment-dashboard&utm_content=author"
 msgstr ""
 
 #: includes/class-dknm-adb-adminbar.php:40

@@ -1,14 +1,14 @@
 === DK Assignment Dashboard ===
 Contributors: douglaskarr
 Tags: dashboard, widget, assignment, tasks, team
-Version: 1.0.1
-Stable tag: 1.0.1
-Tested up to: 7.1
+Version: 1.0.2
+Stable tag: 1.0.2
+Tested up to: 7.2
 Requires at least: 6.0
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Donate link: https://dknewmedia.com
+Donate link: https://dknewmedia.com/?utm_source=wordpress.org&utm_medium=plugin&utm_campaign=dk-assignment-dashboard&utm_content=donate
 
 Assign dashboard tasks to authors and other users, with priorities, due dates, related posts, and completion tracking.
 
@@ -30,7 +30,7 @@ Every time someone logs in, their assigned tasks are visible: who owns the work,
 * Stored as a private custom post type, excluded from search and the public site.
 * Deleting the plugin from Plugins → Installed Plugins removes every task and related plugin data. Deactivate keeps your data.
 
-Built by [DK New Media](https://dknewmedia.com/). Documentation: [Martech Zone](https://martech.zone/wordpress-plugin-to-do-widget/).
+Built by [DK New Media](https://dknewmedia.com/?utm_source=wordpress.org&utm_medium=plugin&utm_campaign=dk-assignment-dashboard&utm_content=readme-author). Visit [Martech Zone](https://martech.zone/wordpress-plugin-to-do-widget/?utm_source=wordpress.org&utm_medium=plugin&utm_campaign=dk-assignment-dashboard&utm_content=readme-docs) for updates on this plugin and other marketing tools. See our [additional free WordPress plugins on Martech Zone](https://martech.zone/free-wordpress-plugins/?utm_source=wordpress.org&utm_medium=plugin&utm_campaign=dk-assignment-dashboard&utm_content=readme-free-plugins).
 
 == Installation ==
 
@@ -58,6 +58,9 @@ No. They use a private post type, are excluded from search, and have no front-en
 
 == Changelog ==
 
+= 1.0.2 =
+* Author, documentation, donate, and readme links now include campaign tracking.
+
 = 1.0.1 =
 * Renamed to DK Assignment Dashboard (slug and text domain dk-assignment-dashboard).
 * All PHP functions, classes, constants, options, AJAX actions, post type, and meta keys now use the dknm_ / DKNM_ prefix. Tasks saved by earlier builds are migrated automatically.
@@ -70,6 +73,9 @@ No. They use a private post type, are excluded from search, and have no front-en
 * Uninstall deletes all plugin data.
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+Author and documentation links now include campaign tracking.
 
 = 1.0.1 =
 Renamed to DK Assignment Dashboard. Existing tasks are migrated on the next admin page load.
